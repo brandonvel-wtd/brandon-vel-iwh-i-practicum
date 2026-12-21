@@ -1,0 +1,22 @@
+doctype html
+html
+  head
+    title= title
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    h1 Add a Pet
+    a(href="/") Return to the homepage
+    form(action="/update-cobj", method="POST")
+      p
+        label(for="name") Name
+        br
+        input(type="text", id="name", name="name", required)
+      p
+        label(for="species") Species
+        br
+        input(type="text", id="species", name="species")
+      p
+        label(for="bio") Bio
+        br
+        input(type="text", id="bio", name="bio")
+      button(type="submit") Create pet
